@@ -669,6 +669,10 @@ app.delete("/api/strains", (req, res) => {
     });
 });
 
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname, "public", "index.html"));
+});
+
 app.listen(PORT, () => {
     console.log(`Preischecker läuft auf http://localhost:${PORT}`);
 });
