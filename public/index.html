@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Produkt Preischecker</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <main class="page">
+
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Live Preisvergleich</p>
+
+                <h1>Produkt Preischecker</h1>
+
+                <p>
+                    Zeigt deine beobachteten Produkte, Weed.de-Produkte nach THC-Stärke,
+                    GreenMedical-Sorten sowie beobachtete Weed.de-Sorten.
+                </p>
+            </div>
+
+            <button id="refreshBtn" type="button">
+                Alles aktualisieren
+            </button>
+        </header>
+
+        <section class="forms-grid">
+            <div class="add-box">
+                <p class="eyebrow">MedCanOneStop</p>
+                <h2>Produkt hinzufügen</h2>
+
+                <form id="addProductForm" class="add-form">
+                    <div class="form-group">
+                        <label for="productName">Produktname optional</label>
+                        <input type="text" id="productName" placeholder="z. B. Neues Produkt" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productUrl">Produkt-Link</label>
+                        <input type="url" id="productUrl" placeholder="https://medcanonestop.com/medcan_product/..."
+                            required />
+                    </div>
+
+                    <button type="submit">
+                        Produkt hinzufügen
+                    </button>
+                </form>
+            </div>
+
+            <div class="add-box">
+                <p class="eyebrow">Weed.de</p>
+                <h2>Sorte beobachten</h2>
+
+                <form id="addStrainForm" class="add-form">
+                    <div class="form-group">
+                        <label for="strainName">Sortenname optional</label>
+                        <input type="text" id="strainName" placeholder="z. B. Oz Melon Jam" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="strainUrl">Weed.de Strain-Link</label>
+                        <input type="url" id="strainUrl" placeholder="https://www.weed.de/strains/..." required />
+                    </div>
+
+                    <button type="submit">
+                        Sorte beobachten
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section class="status-box">
+            <span id="statusText">Bereit zum Laden...</span>
+        </section>
+
+        <section class="section-block accordion">
+            <button class="accordion-header" type="button">
+                <span>
+                    <span class="eyebrow">MedCanOneStop</span>
+                    <strong>Beobachtete Produkte</strong>
+                </span>
+
+                <span class="accordion-icon">+</span>
+            </button>
+
+            <div class="accordion-content">
+                <section id="productGrid" class="product-grid"></section>
+            </div>
+        </section>
+
+        <section class="section-block accordion">
+            <button class="accordion-header" type="button">
+                <span>
+                    <span class="eyebrow">Weed.de</span>
+                    <strong>Beobachtete Sorten</strong>
+                </span>
+
+                <span class="accordion-icon">+</span>
+            </button>
+
+            <div class="accordion-content">
+                <section id="strainGrid" class="product-grid"></section>
+            </div>
+        </section>
+
+        <section class="section-block accordion">
+            <button class="accordion-header" type="button">
+                <span>
+                    <span class="eyebrow">Weed.de</span>
+                    <strong>Günstigste Cannabisblüten</strong>
+                </span>
+
+                <span class="accordion-icon">+</span>
+            </button>
+
+            <div class="accordion-content">
+                <section id="weedGrid" class="weed-groups"></section>
+            </div>
+        </section>
+
+        <section class="section-block accordion">
+            <button class="accordion-header" type="button">
+                <span>
+                    <span class="eyebrow">GreenMedical</span>
+                    <strong>Verfügbare Sorten</strong>
+                </span>
+
+                <span class="accordion-icon">+</span>
+            </button>
+
+            <div class="accordion-content">
+                <section id="greenMedicalGrid" class="product-grid"></section>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
